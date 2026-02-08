@@ -1,28 +1,67 @@
 # Strategic Pillars Configuration
-# 
-# Pillars are your main focus areas — think of them as how you carve up your role thematically.
-# These are NOT time-bound (like quarterly goals). They represent ongoing areas of responsibility
-# that typically stay consistent for 6-12+ months, or until your role significantly changes.
 #
-# PILLAR (ongoing):           GOAL (time-bound):
-# "Revenue Growth"      vs    "Hit 150% quota in Q1"
-# "Product Strategy"    vs    "Launch mobile app"
-# "Customer Retention"  vs    "Reduce churn to <2%"
+# Configured for job search - your main focus areas during the job hunt.
+# These help categorize tasks and track balance across your efforts.
 #
-# Want to change your pillars? Just chat with Claude: "I need to reconfigure my strategic pillars"
-# — it'll help you update how your work ladders up to new focus areas.
-#
-# The Work MCP uses these to categorize tasks and check balance across your work.
+# When you land a role, reconfigure these: "I need to reconfigure my strategic pillars"
 
-pillars: []
-  # Will be populated during onboarding
-  # Example structure:
-  # - id: pillar_id
-  #   name: "Pillar Name"
-  #   description: "What this pillar represents"
-  #   keywords:
-  #     - keyword1
-  #     - keyword2
+pillars:
+  - id: applications
+    name: "Applications"
+    description: "Active job applications - submitting, following up, tracking"
+    keywords:
+      - apply
+      - application
+      - submit
+      - follow up
+      - status
+      - rejection
+      - offer
+      - interview
+      - recruiter
+      - hiring manager
+
+  - id: networking
+    name: "Networking"
+    description: "Building relationships - informational interviews, referrals, connections"
+    keywords:
+      - network
+      - connect
+      - coffee chat
+      - informational
+      - referral
+      - linkedin
+      - introduction
+      - reach out
+      - relationship
+
+  - id: positioning
+    name: "Positioning"
+    description: "Personal brand - CV, LinkedIn, portfolio, online presence"
+    keywords:
+      - resume
+      - cv
+      - linkedin
+      - portfolio
+      - profile
+      - bio
+      - brand
+      - online presence
+      - headline
+
+  - id: skill_development
+    name: "Skill Development"
+    description: "Filling gaps - courses, certifications, projects, practice"
+    keywords:
+      - learn
+      - course
+      - certification
+      - practice
+      - project
+      - skill gap
+      - study
+      - training
+      - upskill
 
 # Priority limits (how many active tasks per priority level)
 priority_limits:
